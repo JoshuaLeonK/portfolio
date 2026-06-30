@@ -1,0 +1,174 @@
+.techStack {
+  position: relative;
+}
+
+.sectionHeader {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent-emerald);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+/* Tabs list styling */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+  list-style: none;
+}
+
+.tabButton {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  font-weight: 500;
+  font-family: var(--font-secondary);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.tabButton:hover {
+  border-color: var(--border-glass-hover);
+  color: var(--text-primary);
+  background: var(--bg-glass-hover);
+}
+
+.activeTab {
+  background: rgba(16, 185, 129, 0.08) !important;
+  border-color: var(--accent-emerald) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Grouped Grid for "Todos" */
+.groupedGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.singleContainer {
+  width: 100%;
+}
+
+/* Card representation of a skill category group */
+.groupCard {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.groupTitle {
+  font-family: var(--font-primary);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  padding-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.groupIcon {
+  color: var(--accent-emerald);
+}
+
+/* Skills grid style */
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.skillCard {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  transition: var(--transition-smooth);
+}
+
+.skillCard:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-color: rgba(16, 185, 129, 0.15);
+  transform: translateY(-2px);
+}
+
+.skillCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.skillName {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.skillSub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.levelIndicator {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.skillCard:hover .levelIndicator {
+  color: var(--accent-emerald);
+  border-color: rgba(16, 185, 129, 0.1);
+  background: rgba(16, 185, 129, 0.04);
+}
+
+@media (max-width: 768px) {
+  .groupCard {
+    padding: 20px;
+  }
+  
+  .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+}
