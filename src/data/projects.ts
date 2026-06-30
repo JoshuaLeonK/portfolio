@@ -1,6 +1,6 @@
 export interface Project {
   id: string;
-  title: string; // Se usará para fallback en TypeScript, pero la UI consumirá translations
+  title: string;
   description: string;
   tags: string[];
   category: 'frontend' | 'backend' | 'fullstack' | 'automation' | 'systems';
@@ -18,11 +18,21 @@ export const projectsData: Project[] = [
     description: "Desarrollo completo (Full Stack) e implementación del sistema público de noticias, transmisión radial interactiva y panel administrativo de la emisora La Voz Del Rey Eterno.",
     tags: ["Next.js", "TypeScript", "Laravel", "PostgreSQL", "REST API", "TailwindCSS"],
     category: "fullstack",
-    // githubUrl: undefined, -> código privado, no se incluye
     demoUrl: "https://lavozdelreyeterno.org",
     featured: true,
     role: "Full Stack Developer",
     duration: "4 meses"
+  },
+  {
+    id: "plataforma-educativa-manantial",
+    title: "Plataforma Educativa Manantial",
+    description: "Diseño de la landing page promocional y arquitectura de integración para un sistema de gestión escolar y aula virtual extendida basada en Moodle.",
+    tags: ["Next.js", "TypeScript", "TailwindCSS", "Moodle API", "Framer Motion"],
+    category: "fullstack",
+    demoUrl: "https://manantial-seven.vercel.app/",
+    featured: true,
+    role: "Full Stack Developer",
+    duration: "2 meses"
   },
   {
     id: "portafolio-personal-3d",
@@ -31,7 +41,7 @@ export const projectsData: Project[] = [
     tags: ["Next.js", "TypeScript", "Vanilla CSS", "Framer Motion", "Vercel"],
     category: "fullstack",
     githubUrl: "https://github.com/JoshuaLeonK/portfolio",
-    demoUrl: "https://github.com/JoshuaLeonK/portfolio", // Puede redirigir al mismo repositorio o demo en vivo
+    demoUrl: "https://github.com/JoshuaLeonK/portfolio",
     featured: true,
     role: "Full Stack Developer",
     duration: "1 semana"

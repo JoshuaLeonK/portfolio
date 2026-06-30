@@ -97,6 +97,10 @@ export const translations: any = {
           title: "Plataforma para Emisora de Radio",
           description: "Desarrollo completo (Full Stack) e implementación del sistema público de noticias, transmisión radial interactiva y panel administrativo de la emisora La Voz Del Rey Eterno."
         },
+        "plataforma-educativa-manantial": {
+          title: "Plataforma Educativa Manantial",
+          description: "Diseño de la landing page promocional y arquitectura de integración para un sistema de gestión escolar y aula virtual extendida basada en Moodle (referenciado en el modelo de aula educativa del Atlántico)."
+        },
         "portafolio-personal-3d": {
           title: "Portafolio Profesional",
           description: "Vitrina digital construida con un diseño minimalista plano, soporte multilingüe ES/EN y optimizaciones de rendimiento estático."
@@ -221,6 +225,10 @@ export const translations: any = {
         "sistema-emisora-radio": {
           title: "Radio Station Platform",
           description: "Full Stack development and implementation of the public news system, interactive radio streaming, and administration dashboard for La Voz Del Rey Eterno."
+        },
+        "plataforma-educativa-manantial": {
+          title: "Manantial Educational Platform",
+          description: "Landing page design and integration architecture for a school management system and extended virtual classroom based on Moodle (referenced from Atlantic department education models)."
         },
         "portafolio-personal-3d": {
           title: "Professional Portfolio",
