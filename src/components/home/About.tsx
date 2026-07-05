@@ -129,7 +129,9 @@ export default function About() {
             <div className={styles.recFooter}>
               <span className={styles.recSignature}>{t("about.recommendation.signature")}</span>
               <a
-                href="#contacto"
+                href="/recomendacion.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className={styles.downloadBtn}
               >
                 <Download size={14} /> {t("about.recommendation.download")}
