@@ -245,3 +245,74 @@
     padding: 24px;
   }
 }
+
+/* Verification challenge styles */
+.verificationGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.verificationRow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(8, 12, 20, 0.4);
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-glass);
+}
+
+.verificationQuestion {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.verificationInputWrapper {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+.inputSuccess {
+  border-color: var(--accent-emerald) !important;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.2) !important;
+}
+
+.checkmarkIcon {
+  position: absolute;
+  right: 14px;
+  color: var(--accent-emerald);
+  font-weight: bold;
+  font-size: 1.1rem;
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.requiredStar {
+  color: #ef4444;
+  margin-left: 2px;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .verificationRow {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+}
+

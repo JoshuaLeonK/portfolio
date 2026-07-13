@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Mail, MapPin, Send, Loader2 } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/icons/BrandIcons";
@@ -15,11 +15,31 @@ export default function Contact() {
   const [message, setMessage] = useState("");
   const [honeypot, setHoneypot] = useState("");
 
+  const [num1, setNum1] = useState<number | null>(null);
+  const [num2, setNum2] = useState<number | null>(null);
+  const [userAnswer, setUserAnswer] = useState("");
+  const [isMounted, setIsMounted] = useState(false);
+  const [interactedAt, setInteractedAt] = useState<number | null>(null);
+
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
   const [submitError, setSubmitError] = useState(false);
 
   const WEB3FORMS_ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "372a1b5a-27b9-4b64-b859-45ec7748d5e6";
+
+  useEffect(() => {
+    setIsMounted(true);
+    setNum1(Math.floor(Math.random() * 9) + 1);
+    setNum2(Math.floor(Math.random() * 9) + 1);
+  }, []);
+
+  const handleInteraction = () => {
+    if (!interactedAt) {
+      setInteractedAt(Date.now());
+    }
+  };
+
+  const isAnswerCorrect = num1 !== null && num2 !== null && parseInt(userAnswer, 10) === (num1 + num2);
 
   const sanitizeInput = (text: string): string => {
     return text
@@ -32,6 +52,11 @@ export default function Contact() {
     e.preventDefault();
     if (!name || !email || !message) return;
 
+    // Check captcha answer first (if javascript is mounted)
+    if (isMounted && !isAnswerCorrect) return;
+
+    // Honeypot check
+    // bots often look for input named 'website' and fill it
     if (honeypot) {
       setIsSubmitting(true);
       await new Promise((resolve) => setTimeout(resolve, 1500));
@@ -41,6 +66,28 @@ export default function Contact() {
       setEmail("");
       setSubject("");
       setMessage("");
+      setUserAnswer("");
+      // Regenerate math challenge
+      setNum1(Math.floor(Math.random() * 9) + 1);
+      setNum2(Math.floor(Math.random() * 9) + 1);
+      return;
+    }
+
+    // Time-based check: bots submit almost instantly after reading the page
+    // If they interact and submit within 3 seconds, treat them as bot
+    if (interactedAt && (Date.now() - interactedAt < 3000)) {
+      setIsSubmitting(true);
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+      setSubmitSuccess(true);
+      setIsSubmitting(false);
+      setName("");
+      setEmail("");
+      setSubject("");
+      setMessage("");
+      setUserAnswer("");
+      // Regenerate math challenge
+      setNum1(Math.floor(Math.random() * 9) + 1);
+      setNum2(Math.floor(Math.random() * 9) + 1);
       return;
     }
 
@@ -76,6 +123,10 @@ export default function Contact() {
         setEmail("");
         setSubject("");
         setMessage("");
+        setUserAnswer("");
+        // Regenerate math challenge
+        setNum1(Math.floor(Math.random() * 9) + 1);
+        setNum2(Math.floor(Math.random() * 9) + 1);
       } else {
         setSubmitError(true);
       }
@@ -175,7 +226,7 @@ export default function Contact() {
               <div style={{ display: "none" }} aria-hidden="true">
                 <input
                   type="text"
-                  name="_honeypot"
+                  name="website"
                   value={honeypot}
                   onChange={(e) => setHoneypot(e.target.value)}
                   tabIndex={-1}
@@ -191,7 +242,10 @@ export default function Contact() {
                   required
                   placeholder={t("contact.form.namePlaceholder")}
                   value={name}
-                  onChange={(e) => setName(e.target.value)}
+                  onChange={(e) => {
+                    setName(e.target.value);
+                    handleInteraction();
+                  }}
                   className={styles.inputField}
                   disabled={isSubmitting}
                 />
@@ -205,7 +259,10 @@ export default function Contact() {
                   required
                   placeholder={t("contact.form.emailPlaceholder")}
                   value={email}
-                  onChange={(e) => setEmail(e.target.value)}
+                  onChange={(e) => {
+                    setEmail(e.target.value);
+                    handleInteraction();
+                  }}
                   className={styles.inputField}
                   disabled={isSubmitting}
                 />
@@ -218,7 +275,10 @@ export default function Contact() {
                   id="subject"
                   placeholder={t("contact.form.subjectPlaceholder")}
                   value={subject}
-                  onChange={(e) => setSubject(e.target.value)}
+                  onChange={(e) => {
+                    setSubject(e.target.value);
+                    handleInteraction();
+                  }}
                   className={styles.inputField}
                   disabled={isSubmitting}
                 />
@@ -231,11 +291,49 @@ export default function Contact() {
                   required
                   placeholder={t("contact.form.messagePlaceholder")}
                   value={message}
-                  onChange={(e) => setMessage(e.target.value)}
+                  onChange={(e) => {
+                    setMessage(e.target.value);
+                    handleInteraction();
+                  }}
                   className={styles.textareaField}
                   disabled={isSubmitting}
                 />
               </div>
+
+              {isMounted && num1 !== null && num2 !== null && (
+                <div className={styles.verificationGroup}>
+                  <label className={styles.formLabel}>
+                    {t("contact.form.verification")} <span className={styles.requiredStar}>*</span>
+                  </label>
+                  <div className={styles.verificationRow}>
+                    <span className={styles.verificationQuestion}>
+                      {t("contact.form.verificationQuestion")
+                        .replace("{num1}", String(num1))
+                        .replace("{num2}", String(num2))}
+                    </span>
+                    <div className={styles.verificationInputWrapper}>
+                      <input
+                        type="text"
+                        required
+                        placeholder={t("contact.form.verificationPlaceholder")}
+                        value={userAnswer}
+                        onChange={(e) => {
+                          setUserAnswer(e.target.value.replace(/\D/g, ""));
+                          handleInteraction();
+                        }}
+                        className={`${styles.inputField} ${isAnswerCorrect ? styles.inputSuccess : ""}`}
+                        disabled={isSubmitting}
+                        maxLength={2}
+                      />
+                      {isAnswerCorrect && (
+                        <span className={styles.checkmarkIcon} aria-label="Verified">
+                          ✓
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              )}
 
               {submitSuccess && (
                 <div className={styles.successMessage}>
@@ -252,7 +350,7 @@ export default function Contact() {
               <button
                 type="submit"
                 className={styles.btnSubmit}
-                disabled={isSubmitting || !name || !email || !message}
+                disabled={isSubmitting || !name || !email || !message || (isMounted && !isAnswerCorrect)}
               >
                 {isSubmitting ? (
                   <>

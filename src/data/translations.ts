@@ -124,7 +124,10 @@ export const translations: any = {
         messagePlaceholder: "Cuéntame los detalles de tu proyecto...",
         submit: "Enviar Mensaje",
         sending: "Enviando...",
-        success: "¡Mensaje enviado con éxito! Te responderé muy pronto."
+        success: "¡Mensaje enviado con éxito! Te responderé muy pronto.",
+        verification: "Verificación de seguridad",
+        verificationPlaceholder: "Resultado",
+        verificationQuestion: "¿Cuánto es {num1} + {num2}?"
       }
     }
   },
@@ -253,7 +256,10 @@ export const translations: any = {
         messagePlaceholder: "Tell me the details of your project...",
         submit: "Send Message",
         sending: "Sending...",
-        success: "Message sent successfully! I will reply very soon."
+        success: "Message sent successfully! I will reply very soon.",
+        verification: "Security Verification",
+        verificationPlaceholder: "Result",
+        verificationQuestion: "What is {num1} + {num2}?"
       }
     }
   }
