@@ -13,6 +13,17 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: "securenova",
+    title: "SecureNova",
+    description: "Plataforma corporativa y sistema de gestión operativa (CMS/CRM a medida) para servicios de seguridad privada, control de accesos y logística preventiva en Colombia.",
+    tags: ["Next.js", "React 19", "TypeScript", "TailwindCSS v4", "Prisma ORM", "Auth.js v5", "Cloudinary", "Resend"],
+    category: "fullstack",
+    demoUrl: "https://securenova-ashy.vercel.app/",
+    featured: true,
+    role: "Full Stack Developer",
+    duration: "3 meses"
+  },
+  {
     id: "sistema-emisora-radio",
     title: "Plataforma para Emisora de Radio",
     description: "Desarrollo completo (Full Stack) e implementación del sistema público de noticias, transmisión radial interactiva y panel administrativo de la emisora La Voz Del Rey Eterno.",

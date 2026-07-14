@@ -93,6 +93,10 @@ export const translations: any = {
         demo: "Ver Demo"
       },
       list: {
+        "securenova": {
+          title: "SecureNova - Gestión Operativa y Seguridad",
+          description: "Plataforma corporativa y CMS/CRM a medida diseñado para la logística preventiva, control de accesos y administración de servicios de seguridad privada en el sector corporativo de Colombia."
+        },
         "sistema-emisora-radio": {
           title: "Plataforma para Emisora de Radio",
           description: "Desarrollo completo (Full Stack) e implementación del sistema público de noticias, transmisión radial interactiva y panel administrativo de la emisora La Voz Del Rey Eterno."
@@ -225,6 +229,10 @@ export const translations: any = {
         demo: "Live Demo"
       },
       list: {
+        "securenova": {
+          title: "SecureNova - Security & Operations Platform",
+          description: "Custom corporate platform and CMS/CRM system designed for preventative logistics, access control, and private security operations management in Colombia's corporate sector."
+        },
         "sistema-emisora-radio": {
           title: "Radio Station Platform",
           description: "Full Stack development and implementation of the public news system, interactive radio streaming, and administration dashboard for La Voz Del Rey Eterno."
