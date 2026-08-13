@@ -19,6 +19,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://joshual.tech"),
   title: "Adalberto León | Full Stack Developer & Automation",
   description: "Portafolio profesional de Adalberto León (JoshuaDev). Diseño y desarrollo de aplicaciones web a medida, APIs y automatización de procesos.",
   keywords: [
@@ -34,10 +35,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Adalberto León (Joshua)" }],
   creator: "Adalberto León",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     title: "Adalberto León | Full Stack Developer",
     description: "Desarrollo de software a medida, APIs de alto rendimiento y automatizaciones operacionales.",
-    url: "https://github.com/JoshuaLeonK",
+    url: "https://joshual.tech",
     siteName: "JoshuaDev Portfolio",
     locale: "es_CO",
     type: "website",
