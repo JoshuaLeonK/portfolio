@@ -18,7 +18,6 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [language, setLanguageState] = useState<Language>("es");
 
   useEffect(() => {
-    // Read user preference from localStorage if available
     const savedLang = localStorage.getItem("portfolio_lang") as Language;
     if (savedLang === "es" || savedLang === "en") {
       setLanguageState(savedLang);
@@ -30,7 +29,6 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     localStorage.setItem("portfolio_lang", lang);
   };
 
-  // Helper translation function to fetch nested strings like t('hero.title')
   const t = (key: string) => {
     const keys = key.split(".");
     let current: any = translations[language];

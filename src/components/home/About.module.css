@@ -48,7 +48,6 @@
   font-weight: 600;
 }
 
-/* Timeline/Stats styling for Right Column */
 .stats {
   display: flex;
   flex-direction: column;
@@ -124,7 +123,6 @@
   line-height: 1.4;
 }
 
-/* Recommendation Letter Styles */
 .recommendationWrapper {
   margin-bottom: 60px;
   width: 100%;
@@ -232,7 +230,6 @@
   transform: translateY(-2px);
 }
 
-/* SVG Clients Row Styles */
 .clientsSection {
   text-align: center;
   border-top: 1px solid rgba(255, 255, 255, 0.04);

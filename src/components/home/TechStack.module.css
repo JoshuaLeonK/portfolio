@@ -29,7 +29,6 @@
   font-size: 1.05rem;
 }
 
-/* Tabs list styling */
 .tabs {
   display: flex;
   justify-content: center;
@@ -64,7 +63,6 @@
   color: var(--text-primary) !important;
 }
 
-/* Grouped Grid for "Todos" */
 .groupedGrid {
   display: flex;
   flex-direction: column;
@@ -75,7 +73,6 @@
   width: 100%;
 }
 
-/* Card representation of a skill category group */
 .groupCard {
   background: var(--bg-glass);
   border: 1px solid var(--border-glass);
@@ -103,7 +100,6 @@
   color: var(--accent-emerald);
 }
 
-/* Skills grid style */
 .skillsGrid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));

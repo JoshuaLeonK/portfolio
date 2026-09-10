@@ -1,6 +1,5 @@
 @import "../styles/variables.css";
 
-/* Base Resets */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -27,7 +26,6 @@ body {
   min-height: -webkit-fill-available;
 }
 
-/* Background Ambient Glows (Emerald & Gold) */
 body::before {
   content: '';
   position: absolute;
@@ -56,7 +54,6 @@ body::after {
   filter: blur(50px);
 }
 
-/* Typography styling */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-primary);
   color: var(--text-primary);
@@ -86,7 +83,6 @@ button, input, textarea, select {
   outline: none;
 }
 
-/* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -105,7 +101,6 @@ button, input, textarea, select {
   background: var(--accent-emerald);
 }
 
-/* Premium Layout & Glass Utilities */
 .container {
   width: 100%;
   max-width: var(--max-width);
@@ -128,7 +123,6 @@ button, input, textarea, select {
   box-shadow: var(--shadow-md);
 }
 
-/* Text Gradients (Sophisticated Emerald & Gold) */
 .text-gradient-emerald-gold {
   background: linear-gradient(135deg, var(--accent-emerald) 0%, var(--accent-gold) 100%);
   -webkit-background-clip: text;
@@ -143,7 +137,6 @@ button, input, textarea, select {
   background-clip: text;
 }
 
-/* Common Section Layout */
 .section {
   padding: 100px 0;
   position: relative;

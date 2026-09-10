@@ -38,7 +38,6 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Intersection Observer to trace active section
   useEffect(() => {
     const sections = navItems.map(item => document.querySelector(item.href));
     
@@ -100,7 +99,6 @@ export default function Navbar() {
             <span className={styles.logoDot}></span>
           </a>
 
-          {/* Desktop Nav Links */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '30px' }}>
             <ul className={styles.navLinks}>
               {navItems.map((item) => {
@@ -120,7 +118,6 @@ export default function Navbar() {
               })}
             </ul>
 
-            {/* Language Switcher */}
             <div className={styles.langSelector}>
               <Globe size={15} className={styles.langIcon} />
               <button
@@ -139,7 +136,6 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
             className={styles.mobileMenuBtn}
             onClick={toggleMenu}
@@ -150,7 +146,6 @@ export default function Navbar() {
         </div>
       </header>
 
-      {/* Mobile Menu Panel */}
       <div className={`${styles.mobileMenu} ${isMenuOpen ? styles.mobileMenuOpen : ""}`}>
         <ul className={styles.mobileLinks}>
           {navItems.map((item) => {
@@ -170,7 +165,6 @@ export default function Navbar() {
           })}
         </ul>
 
-        {/* Mobile Language Switcher */}
         <div className={styles.mobileLangSelector}>
           <Globe size={18} />
           <button
@@ -189,7 +183,6 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Overlay Backdrop */}
       <div
         className={`${styles.overlay} ${isMenuOpen ? styles.overlayVisible : ""}`}
         onClick={toggleMenu}

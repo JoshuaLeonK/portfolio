@@ -29,7 +29,6 @@
   font-size: 1.05rem;
 }
 
-/* Grid layout */
 .grid {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -37,7 +36,6 @@
   align-items: start;
 }
 
-/* Left side: Information and links */
 .infoColumn {
   display: flex;
   flex-direction: column;
@@ -107,7 +105,6 @@
   font-weight: 500;
 }
 
-/* Social links icons row */
 .socialRow {
   display: flex;
   gap: 12px;
@@ -134,7 +131,6 @@
   transform: translateY(-4px);
 }
 
-/* Right side: Glass Form */
 .formCard {
   background: var(--bg-glass);
   backdrop-filter: blur(16px);
@@ -246,7 +242,6 @@
   }
 }
 
-/* Verification challenge styles */
 .verificationGroup {
   display: flex;
   flex-direction: column;

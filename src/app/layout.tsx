@@ -67,7 +67,6 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className={`${outfit.variable} ${jakarta.variable}`}>
-        {/* Security protection script using Next.js Script optimizer */}
         <Script id="security-block" strategy="afterInteractive">
           {`
             document.addEventListener('contextmenu', e => e.preventDefault());

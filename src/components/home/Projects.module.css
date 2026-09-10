@@ -32,7 +32,6 @@
 
 
 
-/* Projects Cards Grid */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
@@ -109,7 +108,6 @@
   gap: 6px;
 }
 
-/* Business Context Section (No-Tech Friendly) */
 .businessContext {
   background: rgba(255, 255, 255, 0.015);
   border: 1px solid rgba(255, 255, 255, 0.03);
@@ -177,7 +175,6 @@
   font-weight: 600;
 }
 
-/* Tag clouds for technologies */
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -201,7 +198,6 @@
   color: var(--text-primary);
 }
 
-/* Card Links footer */
 .links {
   display: flex;
   align-items: center;

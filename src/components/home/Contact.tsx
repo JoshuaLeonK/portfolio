@@ -52,11 +52,9 @@ export default function Contact() {
     e.preventDefault();
     if (!name || !email || !message) return;
 
-    // Check captcha answer first (if javascript is mounted)
     if (isMounted && !isAnswerCorrect) return;
 
-    // Honeypot check
-    // bots often look for input named 'website' and fill it
+    // Anti-bot: honeypot trap
     if (honeypot) {
       setIsSubmitting(true);
       await new Promise((resolve) => setTimeout(resolve, 1500));
@@ -67,14 +65,12 @@ export default function Contact() {
       setSubject("");
       setMessage("");
       setUserAnswer("");
-      // Regenerate math challenge
       setNum1(Math.floor(Math.random() * 9) + 1);
       setNum2(Math.floor(Math.random() * 9) + 1);
       return;
     }
 
-    // Time-based check: bots submit almost instantly after reading the page
-    // If they interact and submit within 3 seconds, treat them as bot
+    // Anti-bot: minimum interaction time threshold (3 seconds)
     if (interactedAt && (Date.now() - interactedAt < 3000)) {
       setIsSubmitting(true);
       await new Promise((resolve) => setTimeout(resolve, 1500));
@@ -85,7 +81,6 @@ export default function Contact() {
       setSubject("");
       setMessage("");
       setUserAnswer("");
-      // Regenerate math challenge
       setNum1(Math.floor(Math.random() * 9) + 1);
       setNum2(Math.floor(Math.random() * 9) + 1);
       return;
@@ -124,7 +119,6 @@ export default function Contact() {
         setSubject("");
         setMessage("");
         setUserAnswer("");
-        // Regenerate math challenge
         setNum1(Math.floor(Math.random() * 9) + 1);
         setNum2(Math.floor(Math.random() * 9) + 1);
       } else {
