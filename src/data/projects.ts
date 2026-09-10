@@ -13,6 +13,17 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: "barbero",
+    title: "BARBERO — SaaS Multi-tenant",
+    description: "Plataforma B2B SaaS integral desarrollada para optimizar la operativa de barberías y erradicar las inasistencias de clientes. Subdominios dinámicos por sede ({slug}.barbero.co), reservas 24/7 con prepago obligatorio, modo TV con cola en vivo, cobro dividido (split-payment), arqueo a ciegas y liquidación automatizada de comisiones.",
+    tags: ["Next.js 14", "TypeScript", "PostgreSQL", "Prisma ORM", "Tailwind CSS", "Resend", "JWT/RBAC", "Multi-tenant"],
+    category: "fullstack",
+    demoUrl: "https://barbero.joshual.tech",
+    featured: true,
+    role: "Full Stack Developer (Desarrollo Individual / Solo)",
+    duration: "Activo / En producción"
+  },
+  {
     id: "securenova",
     title: "SecureNova",
     description: "Plataforma corporativa y sistema de gestión operativa (CMS/CRM a medida) para servicios de seguridad privada, control de accesos y logística preventiva en Colombia.",
@@ -62,6 +73,7 @@ export const projectsData: Project[] = [
 export const skillsData = {
   backend: [
     { name: "Node.js / Express", level: "Avanzado" },
+    { name: ".NET / C#", level: "Intermedio" },
     { name: "Laravel (PHP)", level: "Avanzado" },
     { name: "APIs RESTful", level: "Experto" },
     { name: "Autenticación (JWT, OAuth)", level: "Avanzado" },
@@ -76,6 +88,7 @@ export const skillsData = {
   ],
   databases: [
     { name: "PostgreSQL", level: "Avanzado" },
+    { name: "SQL (Consultas & Procedimientos)", level: "Avanzado" },
     { name: "MySQL / MariaDB", level: "Avanzado" },
     { name: "MongoDB", level: "Intermedio" },
     { name: "Optimización de Consultas", level: "Intermedio" },

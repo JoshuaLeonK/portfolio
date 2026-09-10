@@ -12,6 +12,7 @@ export default function TechStack() {
     const isEn = language === "en";
     const dict: Record<string, { es: string; en: string }> = {
       "Node.js / Express": { es: "Entorno de ejecución backend", en: "Backend runtime environment" },
+      ".NET / C#": { es: "Desarrollo de servicios y APIs robustas", en: "Robust backend services & APIs" },
       "Laravel (PHP)": { es: "Framework estructurado backend", en: "Structured backend framework" },
       "APIs RESTful": { es: "Arquitectura y diseño de endpoints", en: "Endpoint architecture & design" },
       "Autenticación (JWT, OAuth)": { es: "Seguridad y control de acceso", en: "Security & access control" },
@@ -22,6 +23,7 @@ export default function TechStack() {
       "HTML5 / Vanilla CSS": { es: "Estructura y diseño web nativo", en: "Native web structure & styling" },
       "Framer Motion": { es: "Animaciones y micro-interacciones", en: "Animations & micro-interactions" },
       "PostgreSQL": { es: "Base de datos relacional robusta", en: "Robust relational database" },
+      "SQL (Consultas & Procedimientos)": { es: "Consultas complejas, DDL/DML y optimización", en: "Complex queries, DDL/DML & optimization" },
       "MySQL / MariaDB": { es: "Base de datos relacional estándar", en: "Standard relational database" },
       "MongoDB": { es: "Base de datos documental NoSQL", en: "Documental NoSQL database" },
       "Optimización de Consultas": { es: "Aceleración e indexación de datos", en: "Data acceleration & indexing" },

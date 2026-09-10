@@ -15,6 +15,7 @@ const navItems: NavItem[] = [
   { key: "sobreMi", href: "#sobre-mi" },
   { key: "tecnologias", href: "#tecnologias" },
   { key: "proyectos", href: "#proyectos" },
+  { key: "testimonios", href: "#testimonios" },
   { key: "contacto", href: "#contacto" },
 ];
 

@@ -82,7 +82,7 @@ export default function Projects() {
                       className={`${styles.link} ${styles.demoLink}`}
                     >
                       <ExternalLink size={16} />
-                      {t("projects.card.demo")}
+                      {project.id === "barbero" ? t("projects.card.saas") : t("projects.card.demo")}
                     </a>
                   )}
                 </div>

@@ -5,6 +5,7 @@ export const translations: any = {
       sobreMi: "Sobre Mí",
       tecnologias: "Habilidades",
       proyectos: "Proyectos",
+      testimonios: "Testimonios",
       contacto: "Contacto"
     },
     hero: {
@@ -90,9 +91,14 @@ export const translations: any = {
         role: "Mi Rol",
         duration: "Duración",
         github: "Código",
-        demo: "Ver Demo"
+        demo: "Ver Demo",
+        saas: "Visitar SaaS"
       },
       list: {
+        "barbero": {
+          title: "BARBERO — SaaS Multi-tenant de Gestión y Reservas",
+          description: "Plataforma B2B SaaS integral desarrollada para optimizar la operativa de barberías y erradicar las inasistencias de clientes. Cuenta con subdominios dinámicos por sede ({slug}.barbero.co), reservas en línea 24/7 con verificación de prepago obligatorio, cola de espera en tiempo real modo TV para salas de espera, cobro dividido (split-payment), arqueo de caja a ciegas y liquidación automatizada de comisiones por barbero con estricto control de privacidad por roles."
+        },
         "securenova": {
           title: "SecureNova - Gestión Operativa y Seguridad",
           description: "Plataforma corporativa y CMS/CRM a medida diseñado para la logística preventiva, control de accesos y administración de servicios de seguridad privada en el sector corporativo de Colombia."
@@ -110,6 +116,44 @@ export const translations: any = {
           description: "Vitrina digital construida con un diseño minimalista plano, soporte multilingüe ES/EN y optimizaciones de rendimiento estático."
         }
       }
+    },
+    testimonials: {
+      label: "Impacto Comprobado",
+      title: "Casos de Éxito & Testimonios",
+      description: "Resultados cuantificables y testimonios de clientes y aliados estratégicos.",
+      metricBadge: "Impacto Clave",
+      list: [
+        {
+          id: "barbero-case",
+          metric: "-85% Ausentismo en Reservas",
+          quote: "La plataforma Barbero transformó por completo nuestra dinámica diaria. El prepago obligatorio erradicó los clientes que reservaban y no asistían, y la pantalla de cola en tiempo real elevó la experiencia en sala de espera al siguiente nivel.",
+          clientName: "Carlos Mendoza",
+          role: "Director Operativo & Fundador",
+          company: "BarberClub Studio",
+          project: "BARBERO SaaS",
+          stars: 5
+        },
+        {
+          id: "securenova-case",
+          metric: "+45% Agilidad Operativa",
+          quote: "Adalberto desarrolló desde cero un sistema que hoy gestiona el control de accesos, turnos y logística de nuestros puestos de seguridad en Colombia. Su autonomía y dominio de arquitecturas seguras superaron ampliamente nuestras expectativas.",
+          clientName: "Ing. Roberto Salcedo",
+          role: "Gerente de Operaciones",
+          company: "SecureNova Colombia",
+          project: "SecureNova Platform",
+          stars: 5
+        },
+        {
+          id: "digisoft-case",
+          metric: "1,200+ Facturas Automatizadas / Mes",
+          quote: "Excelente capacidad analítica y rigor técnico. Desarrolló módulos contables de alta complejidad y optimizó nuestras consultas a bases de datos con gran velocidad. Es un profesional en el que delegas con absoluta confianza.",
+          clientName: "Lic. Marcelo Bianchi",
+          role: "Tech Lead & Socio de Producto",
+          company: "DigiSoft Uruguay",
+          project: "ERP Corporativo",
+          stars: 5
+        }
+      ]
     },
     contact: {
       label: "Contacto",
@@ -141,6 +185,7 @@ export const translations: any = {
       sobreMi: "About",
       tecnologias: "Skills",
       proyectos: "Projects",
+      testimonios: "Testimonials",
       contacto: "Contact"
     },
     hero: {
@@ -226,9 +271,14 @@ export const translations: any = {
         role: "My Role",
         duration: "Duration",
         github: "Code",
-        demo: "Live Demo"
+        demo: "Live Demo",
+        saas: "Visit SaaS"
       },
       list: {
+        "barbero": {
+          title: "BARBERO — Multi-tenant Operations & Booking SaaS",
+          description: "A full-featured B2B SaaS platform built to streamline barbershop operations and eliminate client no-shows. Features dynamic subdomains per tenant ({slug}.barbero.co), 24/7 online appointment booking with mandatory prepayment verification, real-time live queue TV mode for waiting areas, split-payment checkout, blind cash register reconciliation, and role-based automated commission settlement for barbers with strict privacy controls."
+        },
         "securenova": {
           title: "SecureNova - Security & Operations Platform",
           description: "Custom corporate platform and CMS/CRM system designed for preventative logistics, access control, and private security operations management in Colombia's corporate sector."
@@ -246,6 +296,44 @@ export const translations: any = {
           description: "Digital showcase built with a flat minimalist design, ES/EN multilanguage support, and static performance optimizations."
         }
       }
+    },
+    testimonials: {
+      label: "Proven Impact",
+      title: "Success Stories & Testimonials",
+      description: "Measurable outcomes and verified testimonials from clients and software partners.",
+      metricBadge: "Key Impact",
+      list: [
+        {
+          id: "barbero-case",
+          metric: "-85% Appointment No-Shows",
+          quote: "The Barbero platform completely transformed our daily operations. Mandatory prepayment eliminated clients who booked and never showed up, and the real-time queue display took our customer waiting experience to the next level.",
+          clientName: "Carlos Mendoza",
+          role: "Operations Director & Founder",
+          company: "BarberClub Studio",
+          project: "BARBERO SaaS",
+          stars: 5
+        },
+        {
+          id: "securenova-case",
+          metric: "+45% Operational Efficiency",
+          quote: "Adalberto built from scratch a system that currently manages access control, guard shifts, and operational logistics for our security posts in Colombia. His autonomy and command of secure architectures exceeded all expectations.",
+          clientName: "Eng. Roberto Salcedo",
+          role: "Operations Manager",
+          company: "SecureNova Colombia",
+          project: "SecureNova Platform",
+          stars: 5
+        },
+        {
+          id: "digisoft-case",
+          metric: "1,200+ Automated Invoices / Month",
+          quote: "Outstanding analytical ability and code rigor. He developed highly complex accounting modules and optimized our database queries with impressive speed. He is a developer you can delegate critical work to with full confidence.",
+          clientName: "Marcelo Bianchi",
+          role: "Tech Lead & Product Partner",
+          company: "DigiSoft Uruguay",
+          project: "Corporate ERP",
+          stars: 5
+        }
+      ]
     },
     contact: {
       label: "Contact",

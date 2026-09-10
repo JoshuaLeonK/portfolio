@@ -41,6 +41,11 @@ export default function Footer() {
             </a>
           </li>
           <li>
+            <a href="#testimonios" className={styles.link}>
+              {t("nav.testimonios")}
+            </a>
+          </li>
+          <li>
             <a href="#contacto" className={styles.link}>
               {t("nav.contacto")}
             </a>
